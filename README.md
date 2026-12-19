@@ -1,8 +1,8 @@
 # Last Light Courier
 
-[![make.fun](https://make.fun/badge/best-flight-game-20261219-1200/plays.svg)](https://make.fun/g/best-flight-game-20261219-1200)
-[![make.fun](https://make.fun/badge/best-flight-game-20261219-1200/rating.svg)](https://make.fun/g/best-flight-game-20261219-1200)
-[![make.fun](https://make.fun/badge/best-flight-game-20261219-1200/rank.svg)](https://make.fun/g/best-flight-game-20261219-1200)
+[![make.fun · best-flight-game-20261219-1200](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/newerrap/last-light-courier/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/newerrap/last-light-courier/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
 
 A pseudo-3D biplane mail run down a sunset canyon. Thread the glowing rings to build combo
 score, dodge the rock towers and storm gusts, and land on the runway before the light runs
